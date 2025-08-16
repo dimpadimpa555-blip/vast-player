@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adsterra VAST Ad Example</title>
+  <link rel="stylesheet" href="https://cdn.fluidplayer.com/v3/current/fluidplayer.min.css" />
+  <script src="https://cdn.fluidplayer.com/v3/current/fluidplayer.min.js"></script>
+</head>
+<body>
+  <div style="max-width:800px;margin:auto;">
+    <video id="my-video" controls>
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+  </div>
+
+  <script>
+    var player = fluidPlayer('my-video', {
+      vast: {
+        tagURL: "https://syndication.adsterra.com/vast?zone=YOUR_ZONE_ID"
+      }
+    });
+  </script>
+</body>
+</html>
